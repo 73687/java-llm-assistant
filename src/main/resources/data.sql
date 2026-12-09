@@ -1,0 +1,5 @@
+INSERT INTO knowledge_documents (title, category, content, keywords) VALUES
+('Spring AI Architecture', 'Framework', 'Spring AI provides portable abstractions across AI providers using ChatClient, Advisors for memory and RAG, and native Spring Boot auto-configuration.', 'spring,ai,chatclient,advisor,rag'),
+('LangChain4j Design', 'Framework', 'LangChain4j uses declarative AiServices interfaces, dynamic proxies, ChatMemory providers, and strict JSON schema extraction into Java Records.', 'langchain4j,aiservices,memory,json,record'),
+('Java 21 Virtual Threads for LLMs', 'Performance', 'Project Loom Virtual Threads allow blocking HTTP calls to LLM APIs to scale to thousands of concurrent requests without reactive complexity.', 'java,virtual,threads,loom,performance,concurrency'),
+('Prompt Injection Mitigation', 'Security', 'Always separate system instructions from user input, validate structured outputs against strict schemas, and sanitize retrieved RAG chunks.', 'security,prompt,injection,validation,safety');
