@@ -10,7 +10,7 @@
 ### Submission Links
 * **GitHub Repository URL:** `https://github.com/vistula-team-project-73399/java-llm-assistant`
 * **YouTube Recording URL (120+ min):** `https://youtu.be/YOUR_VIDEO_ID`
-* **Editable PowerPoint (.pptx) URL:** `https://github.com/vistula-team-project-73399/java-llm-assistant/blob/main/presentation.pptx`
+* **Editable PowerPoint (.pptx) URL:** `https://github.com/73687/java-llm-assistant/blob/main/presentation.pptx`
 
 ---
 
